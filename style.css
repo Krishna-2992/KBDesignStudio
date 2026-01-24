@@ -520,3 +520,131 @@ footer {
     padding: 32px 24px;
   }
 }
+
+
+/* ================= PROJECT PAGE ================= */
+
+.back-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: #4f46e5;
+}
+
+/* ---- HERO BAND (RESTORED) ---- */
+.project-hero {
+  margin-top: 80px; /* navbar offset */
+  padding: 80px 80px;
+  background: #f5f5f5; /* light grey band (original feel) */
+}
+
+.project-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.project-hero p {
+  max-width: 720px;
+  font-size: 17px;
+  color: #555;
+}
+
+/* ---- PROJECT SUMMARY (COMPACT) ---- */
+.project-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+  padding: 40px 80px;
+  background: #ffffff;
+}
+
+.project-summary div {
+  background: #f7f7f7;
+  padding: 18px 20px;
+  border-radius: 14px;
+}
+
+.project-summary span {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-summary strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* ---- OVERVIEW ---- */
+.project-overview {
+  padding: 80px 80px;
+  background: #ffffff;
+}
+
+/* ---- SECTIONS ---- */
+.project-section {
+  padding: 70px 80px;
+}
+
+.project-section.light {
+  background: #fafafa;
+}
+
+.project-section.dark {
+  background: #111;
+  color: white;
+}
+
+.project-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+/* ---- IMAGE GALLERY (FIXED SIZE) ---- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  max-height: 260px;      /* 🔥 key fix */
+  object-fit: contain;   /* show full drawing */
+  background: #fff;
+  padding: 12px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .project-hero,
+  .project-summary,
+  .project-overview,
+  .project-section {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-hero {
+    padding: 60px 24px;
+  }
+
+  .project-summary,
+  .project-overview,
+  .project-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
